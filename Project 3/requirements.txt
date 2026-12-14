@@ -1,0 +1,4 @@
+# Direct dependencies used for the P1, P2, and P3 runs.
+numpy==2.5.4
+matplotlib==3.11.2
+Pillow==13.0.0
